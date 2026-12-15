@@ -41,6 +41,8 @@ Bilingual promotional poster (中英双语宣传海报) is included at [`docs/po
 
 ## Install / 安装
 
+Requires DSH `^0.3.0-rc.2`（v0.2.1 起适配 DSH 0.3.0-rc.2：版本声明改为 `engines.dsh`，客户端上下文类型改用 `@deepseek-ai/cordis` 的 `Context`，不再依赖已移除的 `@deepseek-ai/dsh-client-runtime`）。
+
 ```sh
 dsh plugin --profile web add dsh-dice-game
 # or local development:

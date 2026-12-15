@@ -9,7 +9,7 @@
  * Export discipline (packages/client rule): the /client surface carries what
  * cordis loading needs plus types only — all value exports stay internal.
  */
-import type { ClientContext } from '@deepseek-ai/dsh-client-runtime/client'
+import type { Context as ClientContext } from '@deepseek-ai/cordis'
 import { PanelController } from './controller.ts'
 import { mountPanel } from './mount.ts'
 import { mountSidebarEntry } from './sidebar-entry.ts'

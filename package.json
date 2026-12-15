@@ -1,6 +1,6 @@
 {
   "name": "dsh-dice-game",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "🎲 骰子大作战 (Dice Battle) — classic dice games from Jincheng, Shanxi, China (中国山西晋城传统骰子玩法): Liar's Dice (吹牛), Red-point guessing, Red/Blue, Big/Small, Odd/Even and Straight. Single-player vs AI plus PeerJS WebRTC online play, fully bilingual zh/en. Adds a sidebar entry that opens the full game in the center column.",
   "type": "module",
   "license": "MIT",
@@ -38,23 +38,24 @@
     },
     "client": {
       "inject": [
-        "@deepseek-ai/dsh-client-runtime"
+        "@deepseek-ai/dsh-client-ui-conversation"
       ],
       "platform": "web"
     }
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.1.0-rc.6 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-runtime": "^0.1.0-rc.6 || ^0.2.0-rc.1"
+    "@deepseek-ai/dsh-host-webserver": "^0.3.0-rc.2"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-client-runtime": "^0.1.0-rc.6",
-    "@deepseek-ai/dsh-host-webserver": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-host-webserver": "^0.3.0-rc.2",
     "jsdom": "^30.0.1",
     "tsdown": "^0.22.14",
     "typescript": "^7.0.2"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
   },
   "scripts": {
     "build": "tsdown && node build.mjs && node scripts/copy-assets.mjs",
