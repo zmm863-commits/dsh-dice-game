@@ -45,17 +45,17 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.3.0-rc.2"
+    "@deepseek-ai/dsh-host-webserver": "^0.4.0-rc.2"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-host-webserver": "^0.4.0-rc.2",
     "jsdom": "^30.0.1",
     "tsdown": "^0.22.14",
     "typescript": "^7.0.2"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.4.0-rc.2"
   },
   "scripts": {
     "build": "tsdown && node build.mjs && node scripts/copy-assets.mjs",
